@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { ClipboardList, RefreshCw } from 'lucide-react';
+import { RefreshCw } from 'lucide-react';
 import { apiErrorMessage, apiFetch } from '../../api';
 
 interface AuditLog {
