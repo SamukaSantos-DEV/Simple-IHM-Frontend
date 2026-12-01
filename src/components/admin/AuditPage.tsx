@@ -66,7 +66,7 @@ export default function AuditPage() {
         <div className="flex flex-wrap justify-between items-center gap-4 mb-8">
           <div>
             <h1 className="text-3xl font-black tracking-tighter mb-2 flex items-center gap-3">
-              <ClipboardList size={28} />
+              
               Logs de Auditoria
             </h1>
             <p className="text-sm opacity-60">Registro somente leitura das ações realizadas na plataforma.</p>
